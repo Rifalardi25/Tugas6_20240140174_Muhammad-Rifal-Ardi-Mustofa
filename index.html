@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Oasis Band</title>
+    <link rel="stylesheet" href="StyleCH5.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+</head>
+<body>
+    <center>
+        <h1>Oasis</h1>
+        <ul>
+            <li>
+                <h2 id="video">Video Married With Children</h2>
+                <video id="videoElement" controls loop autoplay muted preload="auto">
+                    <source src="Oasis_SA.mp4" type="video/mp4">
+                    <track kind="captions" src="Oasis_SA.mp4" srclang="en" label="English">
+                </video>
+            </li>
+            <li>
+                <h2 id="audio">Audio Married With Children</h2>
+                <audio id="audioElement" controls>
+                    <source src="Oasis_SA.mp3" type="audio/mpeg">
+                </audio>
+            </li>
+        </ul>
+
+        <h2 id="gambar">Gambar Responsive</h2>
+        <picture id="gambarElement">
+            <source media="(max-width: 600px)" srcset="oasis-k.jpg">
+            <source media="(max-width: 1200px)" srcset="oasis-s.jpg">
+            <img src="oasis.jpg" alt="OasisBand">
+        </picture>
+    </center>
+    <script src="jsCH5.js"></script>
+</body>
+</html>
